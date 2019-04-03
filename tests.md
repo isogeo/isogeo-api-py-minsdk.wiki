@@ -1,5 +1,4 @@
-Unit testing
-============
+# Unit testing
 
 It's monitored by [Travis](https://travis-ci.org/Guts/isogeo-api-py-minsdk) but here comes how to execute by itself.
 
@@ -26,7 +25,7 @@ To use with Python 2.x, switch commands to `py -2`.
 
 ### Others
 
-//TO DO\\
+//TO DO \\
 
 ## Launch tests
 
@@ -35,5 +34,3 @@ Inside the virtual environment and from the repository root:
 ```bash
 python -m unittest discover
 ```
-
-

@@ -1,5 +1,3 @@
-Welcome to the isogeo-api-py-minsdk wiki!
+Welcome to the Isogeo Python SDK developer wiki!
 
-* [Installation](install.md)
-* [Testing](testing.md)
-* [How to use](samples.md)
+> For SDK usage [see the RTD documentation](https://isogeo-api-pysdk.readthedocs.io/en/latest/).
