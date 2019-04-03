@@ -1,32 +1,21 @@
 # Structure du code
 
-## Dossier `daemon`
+## Dossier `.vscode`
 
-Contient les fichiers d'installation/désinstallation/exécution du service Isogeo Worker lorsqu'il est exécuté chez le client final.
+Configuration pour l'éditeur Visual Studio Code.
 
-## Dossier `lib`
+## Dossier `docs`
 
-Contient le code JavaScript (exécuté par NodeJS) qui :
+Documentation sur le package :
 
-- gère la connexion avec Isogeo Worker Server (via RabbitMQ)
-- liste les fichiers et bases de données à plat
-- lance les workspaces FME
-- envoie les JSON
+* celle générée automatiquement à partir du code et publiée sur [Read The Docs (RTD)](https://isogeo-api-pysdk.readthedocs.io/en/latest/py-modindex.html)
+* les parties rédigées manuellement en *ReStructured Text (.rst)* pour donner des exemples d'usage, également publiés sur [Read The Docs (RTD)](https://isogeo-api-pysdk.readthedocs.io/en/latest/usage.html)
+* ce wiki ajouté en tant que sous-module git au projet
 
-Les dépendances sont gérées dans le fichier `package.json` et `yarn.lock`.
+## Dossier `isogeo_pysdk`
 
-## Dossier `scripts`
-
-Contient les workspaces FME (.fmw) et leurs dépendances.
+Module Python en lui-même et des exemples d'utilisation (*samples*).
 
 ## Dossier `tests`
 
-Contient les tests fonctionnels unitaires, d'intégration et leurs dépendances.
-
-Voir [Tests](tests).
-
-----
-
-## Versions
-
-TO DOC
+Tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture).
