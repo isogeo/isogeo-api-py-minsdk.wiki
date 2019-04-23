@@ -1,36 +1,33 @@
 # Unit testing
 
-It's monitored by [Travis](https://travis-ci.org/Guts/isogeo-api-py-minsdk) but here comes how to execute by itself.
+Tests are runned by [Travis](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/.travis.yml) and [Azure DevOps Pipelines](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/azure-pipelines.yml) but it's still possible to run it locally.
 
 ## Setting up test environment
 
-### Windows
+### Environment variables
 
-Clone or download the repository, then open a PowerShell inside the repo folder:
+Tests use real API connection settings, which are expected to be stored as environment variables, using system or the `dev.env`file.
 
-```ps
-cd .\tests\
-py -3 -m pip install --upgrade setuptools
-py -3 -m venv venv3_test
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-[Environment]::SetEnvironmentVariable("ISOGEO_API_DEV_ID", "Your Isogeo API APP ID", "User")
-[Environment]::SetEnvironmentVariable("ISOGEO_API_DEV_SECRET", "your Isogeo API APP SECRET", "User")
-.\venv3_test\Scripts\activate
-# now, from inside the virtual env
-pip install --upgrade -r .\requirements_test.txt
-pip install https://github.com/Guts/isogeo-api-py-minsdk/archive/master.zip
+Use the `test+admin@isogeo.fr` account to perform tests and development about user API methods.
+
+To change environment vars in CI:
+
+- [Travis](https://travis-ci.org/isogeo/isogeo-api-py-minsdk/settings)
+- [Azure DevOps](https://dev.azure.com/isogeo/Python%20SDK/_apps/hub/ms.vss-ciworkflow.build-ci-hub?_a=edit-build-definition&id=3&view=Tab_Variables)
+
+### Launch tests
+
+On Windows, using the [included Powershell script](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/tool_test_coverage.ps1):
+
+```powershell
+.\tool_test_coverage.ps1
 ```
 
-To use with Python 2.x, switch commands to `py -2`.
+Or inside the virtual environment and from the repository root:
 
-### Others
-
-//TO DO \\
-
-## Launch tests
-
-Inside the virtual environment and from the repository root:
-
-```bash
+```powershell
+# using unittest
 python -m unittest discover
+# using pytest
+pytest --doctest-modules --junitxml=junit/test-results.xml --cov=com --cov-report=xml --cov-report=html --cov-append tests
 ```
