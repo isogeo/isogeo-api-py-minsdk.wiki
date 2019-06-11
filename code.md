@@ -2,7 +2,14 @@
 
 ## Dossier `.vscode`
 
-Configuration pour l'éditeur Visual Studio Code.
+Configuration pour l'éditeur Visual Studio Code :
+
+* extensions recommandées (`extensions.json`)
+* tâches (`tasks.json`)
+* paramètres d'environnement de travail sur le projet (tests, etc.) (`settings.json`)
+* paramètres de débogage (`launch.json`)
+
+---
 
 ## Dossier `docs`
 
@@ -12,9 +19,25 @@ Documentation sur le package :
 * les parties rédigées manuellement en *ReStructured Text (.rst)* pour donner des exemples d'usage, également publiés sur [Read The Docs (RTD)](https://isogeo-api-pysdk.readthedocs.io/en/latest/usage.html)
 * ce wiki ajouté en tant que sous-module git au projet
 
+----
+
 ## Dossier `isogeo_pysdk`
 
-Module Python en lui-même et des exemples d'utilisation (*samples*).
+Package Python et ses dépendances.
+
+### Sous-dossier `api`
+
+Méthodes correspondant aux routes de l'API.
+
+### Sous-dossier `models`
+
+Objets manipulés par l'API.
+
+### Sous-dossier `samples`
+
+Exemples de scripts pour aider à la réutilisation du package.
+
+----
 
 ## Dossier `tests`
 
