@@ -1,6 +1,4 @@
-# Développement
-
-## Environnement de développement
+# Environnement de développement
 
 Caractéristiques :
 
@@ -12,14 +10,16 @@ Caractéristiques :
 
 Voir [la documentation](http://help.isogeo.com/api/fr/authentication/concepts.html).
 
-### Prérequis
+## Prérequis
 
 Installer Python :
 
 * une version de Python compatible (versions > 3.6+)
 * de préférence en 64 bits
 
-### Environnement
+----
+
+## Environnement
 
 Créer un environnement virtuel :
 
@@ -45,7 +45,7 @@ python -m pipenv install --dev
 
 ----
 
-### Installer le projet pour le développement
+## Installer le projet pour le développement
 
 Depuis la racine du dossier :
 
@@ -57,7 +57,7 @@ python -m pip install -e .
 
 ----
 
-### Configuration
+## Configuration
 
 * télécharger les fichiers d'authentification à l'API Isogeo (voir [la doc](http://help.isogeo.com/manager/fr/applications/details.html#application_authentication_json))
 * compléter le fichier `.env` à partir du modèle situé à la racine du projet. Exemple :
