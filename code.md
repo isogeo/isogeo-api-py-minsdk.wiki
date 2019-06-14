@@ -29,6 +29,10 @@ Package Python et ses dépendances.
 
 Méthodes correspondant aux routes de l'API.
 
+### Sous-dossier `enums`
+
+[Classes d'énumérations](https://fr.wikipedia.org/wiki/Type_%C3%A9num%C3%A9r%C3%A9) correspondant aux listes fermées des valeurs possibles de certains champs.
+
 ### Sous-dossier `models`
 
 Objets manipulés par l'API.
