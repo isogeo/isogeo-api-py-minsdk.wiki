@@ -46,3 +46,12 @@ Exemples de scripts pour aider à la réutilisation du package.
 ## Dossier `tests`
 
 Tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture).
+
+----
+
+## Divers
+
+* `.coveragerc`: configuration pour le calcul de la couverture des tests (_coverage_ / _codecov_)
+* `example.env`: modèle de fichier d'environnement à enregistrer sous
+* `setup.py` : configuration de l'installation du package
+
