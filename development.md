@@ -91,3 +91,17 @@ ISOGEO_USER_PASSWORD=
 ISOGEO_FIXTURES_METADATA_COMPLETE=
 ISOGEO_WORKGROUP_TEST_UUID=
 ```
+
+----
+
+## Règles
+
+### Formatage du code
+
+Le projet s'appuie sur [black](https://github.com/python/black) pour formater automatiquement le code source. Un `git hook` peut également être utilisé afin de formater le code à chaque commit, via [pre-commit](https://pre-commit.com) en installant le _hook _configuré dans le fichier `.pre-commit-config.yaml` : 
+
+```python
+pre-commit install
+```
+
+
