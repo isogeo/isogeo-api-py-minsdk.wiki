@@ -25,8 +25,8 @@ Créer un environnement virtuel :
 
 ```powershell
 # environnement virtuel
-python -m venv .venv_dev
-.venv_dev/Scripts/activate
+py -3.7 -m venv .venv
+.venv/Scripts/activate
 # MAJ pip et setuptools
 python -m pip install -U pip setuptools
 ```
