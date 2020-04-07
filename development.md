@@ -2,7 +2,7 @@
 
 Caractéristiques :
 
-* utiliser de l'API en QA (tenir compte du certificat SSL)
+* utiliser l'API en QA (tenir compte du certificat SSL)
 * gérer les différents flots (_flow_) d'authentification oAuth2 :
   - _Client Credentials_ pour les applications dites de groupes
   - _Authorization Code_ pour les applications dites de l'utilisateur (qui passe par une interface pour entrer son login/mot de passe)
