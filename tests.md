@@ -1,6 +1,6 @@
 # Unit testing
 
-Tests are runned by [Travis](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/.travis.yml) and [Azure DevOps Pipelines](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/azure-pipelines.yml) but it's still possible to run it locally.
+Tests are runned by [Azure DevOps Pipelines](https://github.com/isogeo/isogeo-api-py-minsdk/blob/master/azure-pipelines.yml) but it's still possible to run it locally.
 
 ## Setting up test environment
 
@@ -8,12 +8,18 @@ Tests are runned by [Travis](https://github.com/isogeo/isogeo-api-py-minsdk/blob
 
 Tests use real API connection settings, which are expected to be stored as environment variables, using system or the `dev.env`file.
 
-Use the `test+admin@isogeo.fr` account to perform tests and development about user API methods.
+To change environment vars in [Azure DevOps](https://dev.azure.com/isogeo/Python%20SDK/_apps/hub/ms.vss-ciworkflow.build-ci-hub?_a=edit-build-definition&id=3&view=Tab_Variables).
 
-To change environment vars in CI:
+### Ressources Isogeo
 
-- [Travis](https://travis-ci.org/isogeo/isogeo-api-py-minsdk/settings)
-- [Azure DevOps](https://dev.azure.com/isogeo/Python%20SDK/_apps/hub/ms.vss-ciworkflow.build-ci-hub?_a=edit-build-definition&id=3&view=Tab_Variables)
+- en QA
+- un utilisateur ayant des droits staff
+- une application de type Legacy Workflow
+- une application de groupe à laquelle sont partagées plusieurs métadonnées
+- un groupe de travail : TEST - SDK Python
+- une métadonnée dite complète
+- une métadonnée de service
+
 
 ### Launch tests
 
