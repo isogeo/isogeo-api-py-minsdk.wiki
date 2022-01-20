@@ -14,7 +14,7 @@ Voir [la documentation](http://help.isogeo.com/api/fr/authentication/concepts.ht
 
 Installer Python :
 
-* une version de Python compatible (versions > 3.6+)
+* une version de Python compatible (versions > 3.7+)
 * de préférence en 64 bits
 
 ----
