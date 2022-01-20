@@ -37,7 +37,7 @@ Installer les dépendances :
 # dépendances
 # avec pip
 python -m pip install -U -r .\requirements.txt
-python -m pip install -U -r .\tests\requirements_test.txt
+python -m pip install -U -r .\tests\requirements_dev.txt
 # ou avec pipenv
 python -m pip install -U pipenv
 python -m pipenv install --dev
